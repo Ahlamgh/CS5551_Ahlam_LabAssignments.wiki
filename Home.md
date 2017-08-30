@@ -5,9 +5,10 @@
 ![](https://github.com/Ahlamgh/CS5551_Ahlam_LabAssignments/blob/master/Lab1/Documntation/hospital_classDiagram2.png)
 ## 2)Create ZenHub Tool Account. Create a board, 3 iterations, at least 5 tasks and show the analytics graph
 I create 3 iterations 
-
+[here](https://github.com/Ahlamgh/CS5551_Ahlam_LabAssignments/blob/master/Lab1/Documntation/Itrations.jpg)
 and distribute 6 tasks among them
-[here](![](https://github.com/Ahlamgh/CS5551_Ahlam_LabAssignments/blob/master/Lab1/Documntation/Itrations.jpg))
+
+
 ![](https://github.com/Ahlamgh/CS5551_Ahlam_LabAssignments/blob/master/Lab1/Documntation/distribute_tasks.png)
 
 
