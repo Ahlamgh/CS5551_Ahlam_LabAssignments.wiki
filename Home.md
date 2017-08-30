@@ -12,6 +12,8 @@ distribute 6 tasks among them [here](https://github.com/Ahlamgh/CS5551_Ahlam_Lab
 Iteration1 graph:
 ![](https://github.com/Ahlamgh/CS5551_Ahlam_LabAssignments/blob/master/Lab1/Documntation/Itrations1_graph.png)
 Iteration2 graph:
+![](https://github.com/Ahlamgh/CS5551_Ahlam_LabAssignments/blob/master/Lab1/Documntation/Itrations2_graph.png)
+Iteration3 graph:
 
 
 
