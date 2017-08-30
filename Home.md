@@ -19,17 +19,21 @@ distribute 6 tasks among them [here](https://github.com/Ahlamgh/CS5551_Ahlam_Lab
 
 Iteration1 graph:
 ![](https://github.com/Ahlamgh/CS5551_Ahlam_LabAssignments/blob/master/Lab1/Documntation/Itrations1_graph.png)
+
 Iteration2 graph:
 ![](https://github.com/Ahlamgh/CS5551_Ahlam_LabAssignments/blob/master/Lab1/Documntation/Itrations2_graph.png)
+
 Iteration3 graph:
 ![](https://github.com/Ahlamgh/CS5551_Ahlam_LabAssignments/blob/master/Lab1/Documntation/Itrations3_graph.png)
 
 ***
 
 **3)Create Wiki page. Create a wiki page for your lab assignment through GitHub**
+
 My Wiki page is [here](https://github.com/Ahlamgh/CS5551_Ahlam_LabAssignments/wiki)
 ***
 
 **4)Create GitHub Account. Create a repository by name "CS5551_yourname_labassignments" in remote GitHub. Clone it to local machine**
+
 The Screenshot of this step is [here](https://github.com/Ahlamgh/CS5551_Ahlam_LabAssignments/blob/master/Lab1/Documntation/create_Repo.png)
 
