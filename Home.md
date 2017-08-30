@@ -13,6 +13,7 @@
 * operation staff has many teams
 * each team consists of many doctors and nurses, and each team is leaded by one consultant doctor
 * many teams can treat many patients
+[all screenshots in word file here](https://github.com/Ahlamgh/CS5551_Ahlam_LabAssignments/blob/master/Lab1/Documntation/hospital_classDiagram.docx)
  
 
 ![](https://github.com/Ahlamgh/CS5551_Ahlam_LabAssignments/blob/master/Lab1/Documntation/class_digram%20_part1.jpg)
