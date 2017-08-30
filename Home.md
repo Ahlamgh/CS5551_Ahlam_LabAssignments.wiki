@@ -16,7 +16,7 @@
  
 
 ![](https://github.com/Ahlamgh/CS5551_Ahlam_LabAssignments/blob/master/Lab1/Documntation/class_digram%20_part1.jpg)
-![](https://github.com/Ahlamgh/CS5551_Ahlam_LabAssignments/blob/master/Lab1/Documntation/hospital_classDiagram2.png)
+![](https://github.com/Ahlamgh/CS5551_Ahlam_LabAssignments/blob/master/Lab1/Documntation/class_igram_part2.jpg)
 
 
 ***
