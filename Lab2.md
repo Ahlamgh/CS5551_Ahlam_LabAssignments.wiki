@@ -1,6 +1,11 @@
 # Assignment2
 
 ***
+WireFram
+
+![](https://github.com/Ahlamgh/CS5551_Ahlam_LabAssignments/blob/master/Lab2/Documentation/Wirefram.PNG)
+
+***
 
 Home page that is main page user can press login or register if do not have registerd
 
