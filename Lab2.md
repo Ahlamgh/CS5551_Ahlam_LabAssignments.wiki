@@ -21,6 +21,8 @@ Map page:
 
 It appears map with current location automatically and show traffic .. can search direction for location 
 
+![](https://github.com/Ahlamgh/CS5551_Ahlam_LabAssignments/blob/master/Lab2/Documentation/MapPage.PNG)
+
 
 
 
