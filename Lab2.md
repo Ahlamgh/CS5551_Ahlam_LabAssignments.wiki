@@ -29,6 +29,11 @@ It appears map with current location automatically and show traffic .. can searc
 ![](https://github.com/Ahlamgh/CS5551_Ahlam_LabAssignments/blob/master/Lab2/Documentation/MapPage.PNG)
 
 
+***
+I use many recourse in tutorial and active learning
+// https://developers.google.com/maps/documentation/javascript/geolocation
+
+
 
 
 
