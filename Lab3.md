@@ -15,4 +15,11 @@
 
 ![](https://github.com/Ahlamgh/CS5551_Ahlam_LabAssignments/blob/master/Lab3/Documentation/wireFrameLb3.PNG)
 
+
+***
+Some Resources..
+https://developers.google.com/identity/sign-in/web/sign-in
+https://scotch.io/tutorials/how-to-use-the-javascript-fetch-api-to-get-data
+https://developers.google.com/youtube/v3/docs/search/list 
+
   
