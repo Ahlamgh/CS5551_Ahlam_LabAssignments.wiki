@@ -9,6 +9,8 @@
 
 **Create mashup page.. when user enter word or statement .. it will be translated to Arabic Language and will display 3 top videos on YouTube..**
 
+![](https://github.com/Ahlamgh/CS5551_Ahlam_LabAssignments/blob/master/Lab3/Documentation/MashupPage1.PNG)
+
 **Last thing .. Create wireframe foe pages.. and I use bootstrap and CSS to design pages**
 
   
