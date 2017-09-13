@@ -5,6 +5,7 @@
 
 ![](https://github.com/Ahlamgh/CS5551_Ahlam_LabAssignments/blob/master/Lab3/Documentation/LoginpageLab3Google.PNG)
 
+![](https://github.com/Ahlamgh/CS5551_Ahlam_LabAssignments/blob/master/Lab3/Documentation/LoginpageLb3.PNG)
 
 **Create mashup page.. when user enter word or statement .. it will be translated to Arabic Language and will display 3 top videos on YouTube..**
 
