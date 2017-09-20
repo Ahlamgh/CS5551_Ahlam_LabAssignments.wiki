@@ -9,3 +9,9 @@ Login page has two buttons.. one is for login with google account .. and after l
 ![](https://github.com/Ahlamgh/CS5551_Ahlam_LabAssignments/blob/master/Lab4/Documentation/GoogleLogin.png)
 
 ![](https://github.com/Ahlamgh/CS5551_Ahlam_LabAssignments/blob/master/Lab4/Documentation/Login2Page.png)
+
+Register Page:
+![](https://github.com/Ahlamgh/CS5551_Ahlam_LabAssignments/blob/master/Lab4/Documentation/RegisterPage.png) 
+
+When user Login or register .. it will be redirected to API page.. that user can insert any word or sentence and then translated to Arabic Language:
+ 
