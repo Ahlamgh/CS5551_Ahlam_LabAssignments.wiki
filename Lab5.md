@@ -2,5 +2,7 @@ Taking pictures and save them in Gallery .. and then we can access to Gallery an
 
 ![](https://github.com/Ahlamgh/CS5551_Ahlam_LabAssignments/blob/master/Lab5/Documentaion/Select%20pic.png)
 ![](https://github.com/Ahlamgh/CS5551_Ahlam_LabAssignments/blob/master/Lab5/Documentaion/pictuer%20in%20Gallry.png)
+![](https://github.com/Ahlamgh/CS5551_Ahlam_LabAssignments/blob/master/Lab5/Documentaion/analys1.png)
+
 
  
